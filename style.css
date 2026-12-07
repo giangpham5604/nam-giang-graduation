@@ -212,7 +212,7 @@ a { color: inherit; }
   color: var(--muted);
 }
 
- .rsvp-link {
+.rsvp-link {
   display: inline-block;
   font-size: 13px;
   font-weight: 700;
