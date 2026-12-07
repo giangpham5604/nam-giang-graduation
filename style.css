@@ -74,7 +74,7 @@ a { color: inherit; }
 .contact-section h2 { margin-bottom: 42px; }
 .contacts { width: min(100%, 520px); margin: auto; border-top: 1px solid var(--line); }
 .contact-item { display: grid; grid-template-columns: 1fr 2fr 20px; align-items: center; text-align: left; padding: 19px 4px; border-bottom: 1px solid var(--line); text-decoration: none; }
-.contact-item span { font-size: 11px; letter-spacing: .18em; color: var(--muted); }
+.contact-item span { font-size: 14px; letter-spacing: .18em; color: var(--muted); }
 .contact-item strong { font: 500 20px var(--serif); }
 .contact-item i { color: var(--champagne); font-style: normal; }
 .closing-note { color: var(--muted); font: italic 15px var(--serif); margin: 48px 0 12px; }
