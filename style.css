@@ -51,7 +51,7 @@ a { color: inherit; }
 .invitation-card h2 { font: 500 clamp(42px, 6vw, 64px)/1.08 var(--serif); letter-spacing: -.04em; margin: 0; }
 .invite-message { color: var(--muted); font-size: 11px; line-height: 2; margin: 22px 0 24px; }
 .card-signature { color: var(--muted); font: italic 15px var(--serif); }
-.card-signature span { color: var(--ink); font-size: 22px; margin-left: 5px; }
+.card-signature span { color: #d63827; font-size: 22px; margin-left: 5px; }
 .details-section { padding-bottom: 120px; }
 .details-heading { margin: 58px 0 52px; }
 .eyebrow { color: var(--muted); margin: 0 0 15px; }
