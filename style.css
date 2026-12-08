@@ -264,17 +264,24 @@ a { color: inherit; }
   }
   /* HERO STAMP FIX */
 
-  .hero-stamp i {
-    position: absolute;
-    top: 8px;
-    right: 12px;
-    font-size: 10px;
-  }
+.hero-stamp {
+  position: absolute;
+}
 
-  .hero-stamp span {
-    font-size: 9px;
-    letter-spacing: .12em;
-  }
+.hero-stamp i {
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  font-size: 10px;
+  line-height: 1;
+}
+
+.hero-stamp span {
+  font-size: 9px;
+  letter-spacing: .12em;
+}
   .hero .eyebrow,
   .details-section .eyebrow,
   .contact-section .eyebrow,
