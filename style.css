@@ -253,3 +253,180 @@ a { color: inherit; }
     transition: none;
   }
 }
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 700px) {
+
+  /* GENERAL */
+
+  body {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  .hero .eyebrow,
+  .details-section .eyebrow,
+  .contact-section .eyebrow,
+  .rsvp-section .eyebrow {
+    font-size: 12px;
+    letter-spacing: .15em;
+  }
+
+  .invitation-section > .section-index,
+  .details-section > .section-index,
+  .contact-section > .section-index,
+  .rsvp-section > .section-index {
+    font-size: 12px;
+  }
+
+
+  /* COVER PAGE */
+
+  .hero {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .hero-title {
+    font-size: clamp(32px, 10vw, 76px);
+    line-height: 1.08;
+    letter-spacing: -.045em;
+  }
+
+  .hero-kicker {
+    font-size: 12px;
+  }
+
+  .hero-intro {
+    font-size: 22px;
+  }
+
+  .hero-copy {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .scroll-cue {
+    font-size: 11px;
+  }
+
+
+  /* INVITATION PAGE */
+
+  .invitation-card {
+    width: 95%;
+    max-width: none;
+    box-sizing: border-box;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 55px 20px;
+  }
+
+  .invitation-card h2 {
+    font-size: clamp(34px, 10vw, 52px);
+    line-height: 1.1;
+  }
+
+  .card-topline {
+    font-size: 11px;
+  }
+
+  .invite-label {
+    font-size: 12px;
+  }
+
+  .invite-message {
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  .card-signature {
+    font-size: 24px;
+  }
+
+  .invitation-card .ornament {
+    font-size: 28px;
+  }
+
+
+  /* SAVE THE DATE PAGE */
+
+  .details-heading h2 {
+    font-size: 48px;
+    line-height: 1.1;
+  }
+
+  .details-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .details-section .date-placeholder {
+    font-size: 19px !important;
+    font-weight: 700;
+    line-height: 1.6;
+  }
+
+  .details-section h3 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .details-section p {
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  .details-section a {
+    font-size: 12px;
+  }
+
+
+  /* CONTACT PAGE */
+
+  .contact-section h2 {
+    font-size: 46px;
+    line-height: 1.1;
+  }
+
+  .contacts {
+    width: 95%;
+    max-width: none;
+  }
+
+  .contact-item {
+    padding-top: 22px;
+    padding-bottom: 22px;
+  }
+
+  .contact-item span {
+    font-size: 15px;
+  }
+
+  .contact-item strong {
+    font-size: 21px;
+  }
+
+
+  /* RSVP PAGE */
+
+  .rsvp-section h2 {
+    font-size: 50px;
+    line-height: 1.1;
+  }
+
+  .rsvp-message {
+    max-width: 95%;
+    box-sizing: border-box;
+    font-size: 17px;
+    line-height: 1.8;
+  }
+
+  .rsvp-link {
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .rsvp-note {
+    font-size: 16px;
+  }
+
+}
