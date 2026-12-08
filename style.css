@@ -262,38 +262,7 @@ a { color: inherit; }
   body {
     -webkit-text-size-adjust: 100%;
   }
- /* HERO STAMP FIX */
 
-.hero-stamp {
-  position: absolute;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  gap: 3px;
-}
-
-.hero-stamp i {
-  position: absolute;
-  top: 5px;
-  left: 50%;
-  right: auto;
-  transform: translateX(-50%);
-  font-size: 10px;
-  line-height: 1;
-}
-
-.hero-stamp span {
-  font-size: 9px;
-  letter-spacing: .12em;
-  line-height: 1;
-  margin: 0;
-}
-
-.hero-stamp strong {
-  margin: 0;
-  line-height: 1;
-}
   .hero .eyebrow,
   .details-section .eyebrow,
   .contact-section .eyebrow,
@@ -460,4 +429,36 @@ a { color: inherit; }
     font-size: 16px;
   }
 
+}
+ /* HERO STAMP FIX */
+
+.hero-stamp {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
+}
+
+.hero-stamp i {
+  position: absolute;
+  top: 5px;
+  left: 50%;
+  right: auto;
+  transform: translateX(-50%);
+  font-size: 10px;
+  line-height: 1;
+}
+
+.hero-stamp span {
+  font-size: 9px;
+  letter-spacing: .12em;
+  line-height: 1;
+  margin: 0;
+}
+
+.hero-stamp strong {
+  margin: 0;
+  line-height: 1;
 }
