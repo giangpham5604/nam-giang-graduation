@@ -262,10 +262,15 @@ a { color: inherit; }
   body {
     -webkit-text-size-adjust: 100%;
   }
-  /* HERO STAMP FIX */
+ /* HERO STAMP FIX */
 
 .hero-stamp {
   position: absolute;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 3px;
 }
 
 .hero-stamp i {
@@ -281,6 +286,13 @@ a { color: inherit; }
 .hero-stamp span {
   font-size: 9px;
   letter-spacing: .12em;
+  line-height: 1;
+  margin: 0;
+}
+
+.hero-stamp strong {
+  margin: 0;
+  line-height: 1;
 }
   .hero .eyebrow,
   .details-section .eyebrow,
